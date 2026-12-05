@@ -1,6 +1,6 @@
 # Hide UI Elements
 
-English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
+English | [中文](README_CN.md)
 
 Hide electerm's accessories — the buttons in the tab bar, the icons above the
 terminal, the buttons in the footer — one switch each, so what is left is the
