@@ -1,6 +1,6 @@
 # 隐藏界面元素
 
-[English](README.md) | 中文
+[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
 
 逐项隐藏 electerm 的附属控件：标签栏的按钮、终端上方的图标、底栏的按钮。全部隐藏后，界面上只剩标签栏和终端。
 
